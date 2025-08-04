@@ -1,0 +1,87 @@
+name: neighborskill
+description: Mahalle komşuları arasında beceri ve hizmet paylaşımı platformu
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Firebase bağımlılıkları
+  firebase_core: ^2.15.1
+  firebase_auth: ^4.7.3
+  cloud_firestore: ^4.8.5
+  firebase_storage: ^11.2.6
+  firebase_messaging: ^14.6.7  # Push bildirimler için
+  
+  # Harita ve konum
+  google_maps_flutter: ^2.5.0
+  geolocator: ^10.0.1
+  geocoding: ^2.1.0  # Adres çözümleme
+  
+  # State yönetimi
+  provider: ^6.0.5
+  
+  # Bildirimler
+  flutter_local_notifications: ^15.1.0+1
+  
+  # UI bileşenleri
+  flutter_rating_bar: ^4.0.1
+  cached_network_image: ^3.2.3
+  image_picker: ^1.0.4
+  flutter_svg: ^2.0.7
+  lottie: ^2.6.0  # Animasyonlar için
+  shimmer: ^3.0.0  # Yükleme efektleri için
+  
+  # Yardımcı paketler
+  intl: ^0.18.1  # Tarih ve dil desteği
+  shared_preferences: ^2.2.0  # Yerel veri saklama
+  flutter_secure_storage: ^9.0.0  # Güvenli saklama
+  url_launcher: ^6.1.14  # URL'leri açma
+  permission_handler: ^10.4.3  # İzin yönetimi
+  connectivity_plus: ^4.0.2  # İnternet bağlantı kontrolü
+  device_info_plus: ^9.0.3  # Cihaz bilgisi
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.3
+  flutter_launcher_icons: ^0.13.1  # Uygulama ikonu
+  flutter_native_splash: ^2.3.2  # Açılış ekranı
+
+# Uygulama ikonu yapılandırması
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/app_icon_foreground.png"
+
+# Açılış ekranı yapılandırması
+flutter_native_splash:
+  color: "#2E7D32"
+  image: assets/images/splash_logo.png
+  android: true
+  ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
